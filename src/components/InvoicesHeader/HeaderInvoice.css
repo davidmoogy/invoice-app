@@ -1,0 +1,199 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo-text > h1{
+  font-family: LeagueSpartan;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: -1.13px;
+  text-align: left;
+  color: var(--text);
+}
+
+.filter-add-invoice{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.filter{
+  font-family: LeagueSpartan;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  background: none;
+  cursor: pointer;
+  line-height: 1;
+  letter-spacing: -0.25px;
+  text-align: left;
+  color: var(--text);
+}
+
+.add{
+  width: 150px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 8px 17px 8px 8px;
+  border-radius: 24px;
+  gap: 10px;
+  background-color: var(--accent);
+  border: none;
+  color: var(--card-bg);
+  cursor: pointer;
+}
+
+.circle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    color: var(--accent);
+    background-color: var(--card-bg);
+}
+
+.filter-wrapper {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  z-index: 10;
+}
+
+.dropdown button {
+  padding: 10px;
+  border: none;
+  background: var(--card-bg);
+  cursor: pointer;
+  text-align: left;
+  color: var(--text);
+}
+
+.dropdown button:hover {
+  background: rgba(0,0,0,0.02);
+}
+
+.invoices-container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.invoice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--card-border);
+}
+
+.invoice-id {
+  font-family: LeagueSpartan;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--text);
+  min-width: 100px;
+}
+
+.invoice-date {
+  font-size: 13px;
+  color: var(--muted);
+  min-width: 120px;
+  text-align: center;
+}
+
+.invoice-client {
+  font-size: 13px;
+  color: var(--muted);
+  min-width: 150px;
+  text-align: center;
+}
+
+.invoice-amount {
+  font-family: LeagueSpartan;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--text);
+  min-width: 100px;
+  text-align: right;
+}
+
+.invoice-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 100px;
+  justify-content: center;
+}
+
+.invoice-status.paid {
+  background-color: var(--status-paid-bg);
+  color: var(--status-paid);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--status-paid);
+}
+
+.invoice-arrow {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+  min-width: 30px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.empty-state img {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.empty-state h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.empty-state p {
+  color: var(--muted);
+}

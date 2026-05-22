@@ -1,0 +1,33 @@
+.sidebar-container {
+  width: 103px;
+  height: 100vh;
+  background-color: var(--sidebar-bg);
+  border-bottom-right-radius: 30px;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  top: 0;
+  left: 0;
+}
+.dark-mode-profile {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+}
+.dark-btn {
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.proifile {
+  margin-top: 10px;
+}
+.dark-mode-profile hr {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  margin: 10px 0;
+}
